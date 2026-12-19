@@ -11435,6 +11435,12 @@ function SiteFooter() {
         </div>
         <blockquote className="site-footer__quote">Viver bem<br />também é<br />um bom<br />investimento.</blockquote>
       </div>
+      <div className="container site-footer__credits">
+        <details className="site-footer__signature">
+          <summary aria-label="Ver autoria do site">&lt;/&gt;</summary>
+          <span>Por Camila Aguiar - CodeIn</span>
+        </details>
+      </div>
     </footer>
   );
 }

@@ -4110,6 +4110,59 @@ a {
   background: var(--brand-champagne-light);
 }
 
+.site-footer__credits {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 6px;
+}
+
+.site-footer__signature {
+  position: relative;
+}
+
+.site-footer__signature summary {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: rgba(var(--brand-champagne-light-rgb), 0.5);
+  font-family: monospace;
+  font-size: 0.72rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.site-footer__signature summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-footer__signature summary:hover,
+.site-footer__signature[open] summary,
+.site-footer__signature summary:focus-visible {
+  color: var(--brand-champagne-light);
+}
+
+.site-footer__signature summary:focus-visible {
+  outline: 1px solid var(--brand-champagne);
+  outline-offset: -6px;
+  border-radius: 6px;
+}
+
+.site-footer__signature > span {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  width: max-content;
+  max-width: calc(100vw - 48px);
+  padding: 10px 14px;
+  color: var(--brand-champagne-light);
+  background: var(--brand-deep);
+  border: 1px solid rgba(var(--brand-champagne-light-rgb), 0.25);
+  border-radius: 6px;
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
 .floating-whatsapp {
   position: fixed;
   z-index: 80;
