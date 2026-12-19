@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.4dc63df8.css",
-    "main.js": "/static/js/main.efd55d56.js",
+    "main.css": "/static/css/main.93df0427.css",
+    "main.js": "/static/js/main.f175b152.js",
     "static/js/453.63edb33b.chunk.js": "/static/js/453.63edb33b.chunk.js",
     "static/media/Vivant.mp4": "/static/media/Vivant.5c0684c151e6125cd573.mp4",
     "static/media/Infinity Salvador.mp4": "/static/media/Infinity Salvador.f050f965ecaf6eacfb71.mp4",
@@ -28,29 +28,29 @@
     "static/media/capa_elleve_horto.webp": "/static/media/capa_elleve_horto.54c4ec8d2f5dd13db44e.webp",
     "static/media/thumb.webp": "/static/media/thumb.24f0e5817ca2828c600e.webp",
     "static/media/banner5.webp": "/static/media/banner5.dd3f55adbd3e3a8ef112.webp",
-    "static/media/Bandeira_de_Alagoas.svg": "/static/media/Bandeira_de_Alagoas.edde2b6ec22f41d54c0db0e9cc62da70.svg",
+    "static/media/Bandeira_de_Alagoas.svg": "/static/media/Bandeira_de_Alagoas.d266fa666ca31d63d84ab829acd70167.svg",
     "static/media/banner8.webp": "/static/media/banner8.5f1771ef94e3d047a094.webp",
     "static/media/banner4.webp": "/static/media/banner4.d7a5f61e5a9481ed33f3.webp",
     "static/media/banner3.webp": "/static/media/banner3.95b23e0319322ce7f9b3.webp",
     "static/media/banner6.webp": "/static/media/banner6.82ad3b3c5bbca07cfd22.webp",
-    "static/media/Bandeira_do_Rio_Grande_do_Norte.svg": "/static/media/Bandeira_do_Rio_Grande_do_Norte.84716406c4fa6097c85086e8e8e3f7b4.svg",
+    "static/media/Bandeira_do_Rio_Grande_do_Norte.svg": "/static/media/Bandeira_do_Rio_Grande_do_Norte.7aac4cb8096fb94f24dcb91406de3812.svg",
     "static/media/logocomplementar2bkp.webp": "/static/media/logocomplementar2bkp.55d487870ffc26351fb6.webp",
     "static/media/dione-foto1.webp": "/static/media/dione-foto1.74b4270ac183fb4cc2d5.webp",
     "static/media/logocomplementar1.webp": "/static/media/logocomplementar1.0a03da9e013df2f44103.webp",
     "static/media/logo1.webp": "/static/media/logo1.20a992d1f3ac4039e501.webp",
     "static/media/logo2vermelho.webp": "/static/media/logo2vermelho.11296e3448c73a68cfd5.webp",
-    "static/media/Bandeira_do_Ceará.svg": "/static/media/Bandeira_do_Ceará.cfc8edbdebd7a10bce08f60738915328.svg",
+    "static/media/Bandeira_do_Ceará.svg": "/static/media/Bandeira_do_Ceará.10d43fa9c60fd7c7f984f34091ff265f.svg",
     "static/media/Bandeira_da_Bahia.webp": "/static/media/Bandeira_da_Bahia.b5811a4bc190d43768f1.webp",
     "index.html": "/index.html",
-    "static/media/Bandeira_de_Pernambuco.svg": "/static/media/Bandeira_de_Pernambuco.a66b660d13395c20f18b581cfcd6af14.svg",
-    "static/media/Bandeira_de_Sergipe.svg": "/static/media/Bandeira_de_Sergipe.0d74baafa9e5f9004c8f81ef9268eddf.svg",
+    "static/media/Bandeira_de_Pernambuco.svg": "/static/media/Bandeira_de_Pernambuco.70cf35895fa1b5d2b3bf9a3e360226fc.svg",
+    "static/media/Bandeira_de_Sergipe.svg": "/static/media/Bandeira_de_Sergipe.812af8f4e9738f7259c1b7d3a67dbdc5.svg",
     "static/media/Bandeira_da_Paraiba.svg": "/static/media/Bandeira_da_Paraiba.26e57b7aa343d64f5e79f705e7469dda.svg",
-    "main.4dc63df8.css.map": "/static/css/main.4dc63df8.css.map",
-    "main.efd55d56.js.map": "/static/js/main.efd55d56.js.map",
+    "main.93df0427.css.map": "/static/css/main.93df0427.css.map",
+    "main.f175b152.js.map": "/static/js/main.f175b152.js.map",
     "453.63edb33b.chunk.js.map": "/static/js/453.63edb33b.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.4dc63df8.css",
-    "static/js/main.efd55d56.js"
+    "static/css/main.93df0427.css",
+    "static/js/main.f175b152.js"
   ]
 }
