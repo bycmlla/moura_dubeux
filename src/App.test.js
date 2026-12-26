@@ -210,6 +210,7 @@ test('renders the additional book-based developments', async () => {
     'Poème Horto',
     'Rivê',
     'Salvador 220',
+    'Ún1ca Horto',
     'Vivant',
   ].forEach((name) => expect(screen.getByRole('heading', { name, level: 3 })).toBeInTheDocument());
 });

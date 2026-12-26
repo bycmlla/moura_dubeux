@@ -3819,6 +3819,118 @@ const beachClassJaguaribeTypicalFloor4 = process.env.NODE_ENV === 'production'
 const beachClassJaguaribeLocation = process.env.NODE_ENV === 'production'
   ? getMediaUrl("Empreendimentos/Bahia/Beach_Class_Jaguaribe_Organizado/localizacao/frente_mar_praia_jaguaribe.webp")
   : require("./assets/Empreendimentos/Bahia/Beach_Class_Jaguaribe_Organizado/localizacao/frente_mar_praia_jaguaribe.webp");
+const un1caHortoCover = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/capa/un1ca_horto_fachada_ao_entardecer.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/capa/un1ca_horto_fachada_ao_entardecer.png");
+const un1caHortoTower = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/01_torre_residencial.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/01_torre_residencial.png");
+const un1caHortoEntrance = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/02_portaria_vista_diurna.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/02_portaria_vista_diurna.png");
+const un1caHortoAccess = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/03_guarita_e_acesso.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/03_guarita_e_acesso.png");
+const un1caHortoPools = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/04_piscinas_adulto_e_infantil.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/04_piscinas_adulto_e_infantil.png");
+const un1caHortoGourmet = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/05_espaco_gourmet_com_churrasqueira.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/05_espaco_gourmet_com_churrasqueira.png");
+const un1caHortoGym = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/06_academia.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/06_academia.png");
+const un1caHortoPartyRoom = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/07_salao_de_festas.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/07_salao_de_festas.png");
+const un1caHortoPlayground = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/08_playground.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/08_playground.png");
+const un1caHortoOutdoorFitness = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/09_fitness_externo.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/09_fitness_externo.png");
+const un1caHortoOutdoorGames = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/10_jogos_externos_futmesa.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/10_jogos_externos_futmesa.png");
+const un1caHortoPicnic = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/11_espaco_piquenique_e_redario.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/11_espaco_piquenique_e_redario.png");
+const un1caHortoEveningSquare = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/12_praca_ao_anoitecer.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/12_praca_ao_anoitecer.png");
+const un1caHortoPetPlace = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/13_pet_place_com_pet_wash.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/13_pet_place_com_pet_wash.png");
+const un1caHortoLeisureAerial = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/14_vista_aerea_piscinas_e_lazer.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/14_vista_aerea_piscinas_e_lazer.png");
+const un1caHortoPoolSquare = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/15_praca_banco_junto_a_piscina.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/15_praca_banco_junto_a_piscina.png");
+const un1caHortoLiving = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/16_sala_living.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/16_sala_living.png");
+const un1caHortoBalcony = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/17_varanda_living.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/17_varanda_living.png");
+const un1caHortoDoubleBedroom = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/18_quarto_de_casal.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/18_quarto_de_casal.png");
+const un1caHortoSingleBedroom = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/19_quarto_de_solteiro.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/19_quarto_de_solteiro.png");
+const un1caHortoBedroomDesk = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/20_quarto_de_solteiro_escrivaninha.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/20_quarto_de_solteiro_escrivaninha.png");
+const un1caHortoHomeLiving = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/21_sala_home.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/imagens_empreendimento/21_sala_home.png");
+const un1caHortoLivingPlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/01_living_46_27m2_2_quartos_com_suite.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/01_living_46_27m2_2_quartos_com_suite.png");
+const un1caHortoHomePlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/02_home_44_04m2_2_quartos_com_suite.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/02_home_44_04m2_2_quartos_com_suite.png");
+const un1caHortoHomeSmartPlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/03_home_smart_32_64m2_1_quarto_terreo.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/03_home_smart_32_64m2_1_quarto_terreo.png");
+const un1caHortoTypicalPlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/04_pavimento_tipo.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/04_pavimento_tipo.png");
+const un1caHortoGroundPlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/05_pavimento_terreo.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/05_pavimento_terreo.png");
+const un1caHortoTowersPlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/06_implantacao_torres_e_fases.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/06_implantacao_torres_e_fases.png");
+const un1caHortoLeisurePlan = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/07_implantacao_lazer_e_areas_comuns.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/plantas/07_implantacao_lazer_e_areas_comuns.png");
+const un1caHortoLocationMap = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/01_mapa_e_tempos_de_deslocamento.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/01_mapa_e_tempos_de_deslocamento.png");
+const un1caHortoLocationAerial = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/02_vista_aerea_av_vasco_da_gama.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/02_vista_aerea_av_vasco_da_gama.png");
+const un1caHortoBrt = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/03_estacao_brt.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/03_estacao_brt.png");
+const un1caHortoAssai = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/04_assai_atacadista.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/04_assai_atacadista.png");
+const un1caHortoAtakarejo = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/05_atakadao_atakarejo.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/05_atakadao_atakarejo.png");
+const un1caHortoFonteNova = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/06_arena_fonte_nova_e_dique_do_tororo.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/06_arena_fonte_nova_e_dique_do_tororo.png");
+const un1caHortoHiperideal = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/07_supermercado_hiperideal.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/07_supermercado_hiperideal.png");
+const un1caHortoSkyfit = process.env.NODE_ENV === 'production'
+  ? getMediaUrl("Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/08_academia_skyfit.png")
+  : require("./assets/Empreendimentos/Bahia/Un1ca_Horto_Organizado/localizacao/08_academia_skyfit.png");
+
 const unicaCardealCover = process.env.NODE_ENV === 'production'
   ? getMediaUrl("Empreendimentos/Bahia/Unica_Cardeal_Organizado/Unica_Cardeal_Organizado/foto_capa.webp")
   : require("./assets/Empreendimentos/Bahia/Unica_Cardeal_Organizado/Unica_Cardeal_Organizado/foto_capa.webp");
@@ -8532,6 +8644,77 @@ const additionalDevelopments = [
     ],
   }),
   createDevelopment({
+    slug: 'un1ca-horto', name: 'Ún1ca Horto', image: un1caHortoCover,
+    developer: 'Ún1ca (MDNE)',
+    city: 'Salvador, BA', neighborhood: 'Engenho Velho de Brotas', locationTitle: 'Avenida Vasco da Gama, próximo à estação BRT Ogunjá',
+    address: 'Avenida Vasco da Gama, 3051 - Engenho Velho de Brotas, Salvador/BA',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Avenida%20Vasco%20da%20Gama%203051%20Engenho%20Velho%20de%20Brotas%20Salvador%20BA',
+    area: '32,64 a 46,27 m²', profile: '1 ou 2 quartos, com suíte e varanda nas opções de 2 quartos', detail: '480 apartamentos em 3 torres',
+    description: 'O Ún1ca Horto reúne 480 apartamentos em três torres na Avenida Vasco da Gama, perto da estação BRT Ogunjá, em Salvador. São opções Living de 46,27 m² e Home de 44,04 m², ambas com 2 quartos, suíte e varanda, além do Home Smart de 32,64 m², com 1 quarto no térreo. O projeto integra o residencial a uma área comercial e prevê piscinas, academia e espaços de convivência ao ar livre. Material preliminar para treinamento de corretores, com imagens ilustrativas e plantas sujeitas a alterações.',
+    highlights: ['32,64 a 46,27 m²', '1 ou 2 quartos', '3 torres e 480 apartamentos', 'Próximo ao BRT Ogunjá'],
+    stats: [['Construtora', 'Ún1ca (MDNE)'], ['Localização', 'Engenho Velho de Brotas'], ['Tipologias', 'Living, Home e Home Smart'], ['Garagem', '1 vaga rotativa por unidade, sem vaga fixa vinculada']],
+    technical: [
+      ['Área do terreno', '10.440,69 m²'],
+      ['Torres', '3: Viva, Conecta e Move'],
+      ['Pavimentos', 'Térreo + 19 pavimentos por torre'],
+      ['Unidades', '480 apartamentos: 160 na primeira fase e 320 na segunda'],
+      ['Unidades por andar', '8 apartamentos'],
+      ['Elevadores', '3 por torre'],
+      ['Living', '46,27 m² - 2 quartos com suíte, varanda e laje para ar-condicionado'],
+      ['Home', '44,04 m² - 2 quartos com suíte, varanda e laje para ar-condicionado'],
+      ['Home Smart', '32,64 m² - 1 quarto, unidade 002 no térreo de cada torre'],
+      ['Unidades PcD', '24 unidades no último pavimento, conforme a ficha técnica'],
+      ['Garagem', '1 vaga rotativa por unidade, sem vaga fixa vinculada; 70% das vagas para carros e 30% para motos'],
+      ['Material', 'Preliminar para treinamento de corretores; perspectivas ilustrativas e plantas sujeitas a alterações. Móveis, objetos e acabamentos ilustrados não fazem parte do contrato'],
+    ],
+    amenities: ['Piscina adulta com deck molhado', 'Piscina infantil', 'Espaço gourmet com churrasqueira', 'Salão de festas', 'Praça de boas-vindas', 'Praça central', 'Espaço para piquenique', 'Redário', 'Academia', 'Fitness externo', 'Jogos ao ar livre com futmesa', 'Playground', 'Pet place com pet wash', 'Bicicletário'],
+    security: ['Previsão de guarita e portão automático', 'Infraestrutura para controle de acesso de veículos e pedestres'],
+    sustainability: ['Paisagismo com espécies nativas', 'Iluminação com sensores de presença nos halls', 'Torneiras com arejador', 'Bacias com descarga dupla', 'Previsão de medição individualizada de água', 'Coletores para coleta seletiva'],
+    gallery: [
+      { src: un1caHortoCover, titulo: 'Ún1ca Horto - fachada ao entardecer' },
+      { src: un1caHortoTower, titulo: 'Torre residencial do Ún1ca Horto' },
+      { src: un1caHortoEntrance, titulo: 'Portaria - vista diurna' },
+      { src: un1caHortoAccess, titulo: 'Guarita e acesso ao empreendimento' },
+      { src: un1caHortoPools, titulo: 'Piscinas adulto e infantil' },
+      { src: un1caHortoGourmet, titulo: 'Espaço gourmet com churrasqueira' },
+      { src: un1caHortoGym, titulo: 'Academia do condomínio' },
+      { src: un1caHortoPartyRoom, titulo: 'Salão de festas' },
+      { src: un1caHortoPlayground, titulo: 'Playground' },
+      { src: un1caHortoOutdoorFitness, titulo: 'Fitness externo' },
+      { src: un1caHortoOutdoorGames, titulo: 'Jogos externos com futmesa' },
+      { src: un1caHortoPicnic, titulo: 'Espaço para piquenique e redário' },
+      { src: un1caHortoEveningSquare, titulo: 'Praça ao anoitecer' },
+      { src: un1caHortoPetPlace, titulo: 'Pet place com pet wash' },
+      { src: un1caHortoLeisureAerial, titulo: 'Vista aérea das piscinas e do lazer' },
+      { src: un1caHortoPoolSquare, titulo: 'Praça com banco junto à piscina' },
+      { src: un1caHortoLiving, titulo: 'Sala do apartamento Living' },
+      { src: un1caHortoBalcony, titulo: 'Varanda do apartamento Living' },
+      { src: un1caHortoDoubleBedroom, titulo: 'Quarto de casal' },
+      { src: un1caHortoSingleBedroom, titulo: 'Quarto de solteiro' },
+      { src: un1caHortoBedroomDesk, titulo: 'Quarto de solteiro com escrivaninha' },
+      { src: un1caHortoHomeLiving, titulo: 'Sala do apartamento Home' },
+    ],
+    floorPlans: [
+      { src: un1caHortoLivingPlan, titulo: 'Planta Living - 46,27 m² - 2 quartos com suíte' },
+      { src: un1caHortoHomePlan, titulo: 'Planta Home - 44,04 m² - 2 quartos com suíte' },
+      { src: un1caHortoHomeSmartPlan, titulo: 'Planta Home Smart - 32,64 m² - 1 quarto no térreo' },
+      { src: un1caHortoTypicalPlan, titulo: 'Planta do pavimento tipo' },
+      { src: un1caHortoGroundPlan, titulo: 'Planta do pavimento térreo' },
+      { src: un1caHortoTowersPlan, titulo: 'Implantação das torres e fases' },
+      { src: un1caHortoLeisurePlan, titulo: 'Implantação do lazer e das áreas comuns' },
+    ],
+    locationImages: [
+      { src: un1caHortoLocationMap, titulo: 'Mapa de localização e tempos de deslocamento do Ún1ca Horto' },
+      { src: un1caHortoLocationAerial, titulo: 'Vista aérea da Avenida Vasco da Gama' },
+      { src: un1caHortoBrt, titulo: 'Entorno: estação BRT Ogunjá' },
+      { src: un1caHortoAssai, titulo: 'Entorno: Assaí Atacadista' },
+      { src: un1caHortoAtakarejo, titulo: 'Entorno: Atakadão Atakarejo' },
+      { src: un1caHortoFonteNova, titulo: 'Entorno: Arena Fonte Nova e Dique do Tororó' },
+      { src: un1caHortoHiperideal, titulo: 'Entorno: Supermercado Hiperideal' },
+      { src: un1caHortoSkyfit, titulo: 'Entorno: academia SkyFit' },
+    ],
+  }),
+  createDevelopment({
     slug: 'unica-cardeal', name: 'Única Cardeal', image: unicaCardealCover,
     city: 'Salvador, BA', neighborhood: 'Federação', locationTitle: 'Avenida Cardeal da Silva - Salvador/BA',
     address: 'Avenida Cardeal da Silva, Salvador/BA',
@@ -10788,7 +10971,7 @@ function DevelopmentDetail({ development }) {
   const touchStartX = useRef(null);
   const activeImages = activeLightbox ? lightboxGroups[activeLightbox.group] : [];
   const activeImage = activeLightbox ? activeImages[activeLightbox.index] : null;
-  const showAllOrganizedImages = ['elleve-horto', 'miratmartins', 'beachclassriovermelho', 'casa-sombreiros', 'hortoessence', 'infinity-salvador-business', 'poeme-horto', 'jardinsdoparque', 'concept-jatiuca', 'lanai-beach', 'beach-class-milagres', 'beach-class-natal', 'florata-tirol', 'les-amis-lagoa-nova', 'beach-class-ponta-negra', 'beach-class-porto-das-dunas', 'mirage', 'cyano', 'salvador220', 'vivant', 'beachclassjaguaribe', 'beachclassbahia', 'rive', 'mansaoothon', 'unica-cardeal', 'mood-colina', 'mood-club', 'mood-costa-azul', 'mood-sol-bahia', 'arthur-bruno-schwambach', 'concept-joao-farinha', 'infinity-recife', 'lucena-plaza', 'edificio-libano', 'beach-class-manguinhos', 'beach-class-marine', 'beach-class-solare', 'beach-class-wave', 'beach-class-cumbuco', 'concept-joao-pessoa', 'concept-jardins', 'casa-jardins', 'casa-boris', 'miraflor-passeio-kennedy', 'beach-class-iracema', 'mirante-ruy-carneiro', 'mood-candelaria', 'mood-jacarecica', 'mood-murilopolis', 'parque-das-palmeiras', 'mood-parque-das-dunas', 'trairi-517', 'venancio-barbosa', 'verdano'].includes(development?.slug);
+  const showAllOrganizedImages = ['elleve-horto', 'miratmartins', 'beachclassriovermelho', 'casa-sombreiros', 'hortoessence', 'infinity-salvador-business', 'poeme-horto', 'jardinsdoparque', 'concept-jatiuca', 'lanai-beach', 'beach-class-milagres', 'beach-class-natal', 'florata-tirol', 'les-amis-lagoa-nova', 'beach-class-ponta-negra', 'beach-class-porto-das-dunas', 'mirage', 'cyano', 'salvador220', 'vivant', 'beachclassjaguaribe', 'beachclassbahia', 'rive', 'mansaoothon', 'un1ca-horto', 'unica-cardeal', 'mood-colina', 'mood-club', 'mood-costa-azul', 'mood-sol-bahia', 'arthur-bruno-schwambach', 'concept-joao-farinha', 'infinity-recife', 'lucena-plaza', 'edificio-libano', 'beach-class-manguinhos', 'beach-class-marine', 'beach-class-solare', 'beach-class-wave', 'beach-class-cumbuco', 'concept-joao-pessoa', 'concept-jardins', 'casa-jardins', 'casa-boris', 'miraflor-passeio-kennedy', 'beach-class-iracema', 'mirante-ruy-carneiro', 'mood-candelaria', 'mood-jacarecica', 'mood-murilopolis', 'parque-das-palmeiras', 'mood-parque-das-dunas', 'trairi-517', 'venancio-barbosa', 'verdano'].includes(development?.slug);
   const visibleGalleryImages = lightboxGroups.gallery.slice(0, 5);
   const remainingGalleryCount = Math.max(0, lightboxGroups.gallery.length - visibleGalleryImages.length);
   const visibleFloorPlans = showAllOrganizedImages
