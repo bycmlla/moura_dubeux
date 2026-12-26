@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.93df0427.css",
-    "main.js": "/static/js/main.f175b152.js",
+    "main.js": "/static/js/main.c9136ebd.js",
     "static/js/453.63edb33b.chunk.js": "/static/js/453.63edb33b.chunk.js",
     "static/media/Vivant.mp4": "/static/media/Vivant.5c0684c151e6125cd573.mp4",
     "static/media/Infinity Salvador.mp4": "/static/media/Infinity Salvador.f050f965ecaf6eacfb71.mp4",
@@ -46,11 +46,11 @@
     "static/media/Bandeira_de_Sergipe.svg": "/static/media/Bandeira_de_Sergipe.812af8f4e9738f7259c1b7d3a67dbdc5.svg",
     "static/media/Bandeira_da_Paraiba.svg": "/static/media/Bandeira_da_Paraiba.26e57b7aa343d64f5e79f705e7469dda.svg",
     "main.93df0427.css.map": "/static/css/main.93df0427.css.map",
-    "main.f175b152.js.map": "/static/js/main.f175b152.js.map",
+    "main.c9136ebd.js.map": "/static/js/main.c9136ebd.js.map",
     "453.63edb33b.chunk.js.map": "/static/js/453.63edb33b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.93df0427.css",
-    "static/js/main.f175b152.js"
+    "static/js/main.c9136ebd.js"
   ]
 }
